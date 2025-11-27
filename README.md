@@ -1,4 +1,4 @@
-# DASHBOARD 
+# DASHBOARD
 A simple command-line script that prints a system information and that uses bash to create a built-in Linux command line,Command substitution
 String formatting,Organizing output cleanly.
 ## Description
